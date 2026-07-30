@@ -1,0 +1,9 @@
+id,review,Sentiment,Spam
+1,This phone is amazing.,Positive,False
+2,Worst purchase ever.,Negative,False
+3,Buy now and get 50% discount.,Positive,True
+4,Delivery was okay.,Positive,False
+5,Excellent product.,Positive,False
+6,Click here to win cash.,Positive,True
+7,I hate this item.,Negative,False
+8,Highly recommended.,Positive,False
